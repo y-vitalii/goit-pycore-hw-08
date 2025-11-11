@@ -39,7 +39,6 @@ def main():
             print(add_contact(args, book))
 
         elif command == "change":
-            print(book)
             print(change_phone(args, book))
 
         elif command == "phone":
@@ -78,7 +77,6 @@ def add_contact(args, book: AddressBook):
 @input_error
 def change_phone(args, book: AddressBook):
     name, old_phone, new_phone, *_ = args
-    print(book)
     record = book.find(name)
 
     if not record:
